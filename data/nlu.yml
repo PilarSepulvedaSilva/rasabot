@@ -1,0 +1,124 @@
+version: "3.1"
+
+nlu:
+- intent: saludo
+  examples: |
+    - Hola
+    - Buenas
+    - Buenas tardes
+    - Buenas noches
+    - Buen día
+    - Qué tal
+    - Qué hay
+    - Cómo estás
+    - Cómo te va
+    - Cómo andas
+    - Qué onda
+    - Ey
+    - Qué hubo
+    - Quiubo
+    - Holitas
+    - Saludos
+    - Saludos cordiales
+    - Saludos afectuosos
+    - Saludos atentos
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: adiós
+  examples: |
+    - adiós
+    - nos vemos luego
+    - buenas noches
+    - adiós
+    - que tengas un buen día
+    - nos vemos por ahí
+    - chao
+    - hasta luego
+
+- intent: afirmar
+  examples: |
+    - sí
+    - y
+    - de hecho
+    - por supuesto
+    - eso suena bien
+    - correcto
+
+
+- intención: negar
+examples: |
+  - no
+  - nunca
+  - no lo creo
+  - no me gusta
+  - de ninguna manera
+  - en realidad no
+  - no, gracias
+  - no, no quiero
+  - no, no es así
+  - no, no es correcto
+  - no, no es cierto
+  - no, no es verdad
+  - no, no es así
+  - no, no es correcto
+
+
+- intent: estado de ánimo_genial
+examples: |
+- perfecto
+- genial
+- increíble
+- me siento como un rey
+- maravilloso
+- me siento muy bien
+- estoy genial
+- estoy increíble
+- voy a salvar el mundo
+- súper emocionado
+- extremadamente bueno
+- muy bien
+- tan bueno
+- tan perfecto
+- fantástico
+- fabuloso
+- fenomenal
+- maravilloso
+- sensacional
+- estupendo
+- tremendo
+
+- intent: mood_unhappy
+  examples: |
+    - my day was horrible
+    - I am sad
+    - I don't feel very well
+    - I am disappointed
+    - super sad
+    - I'm so sad
+    - sad
+    - very sad
+    - unhappy
+    - not good
+    - not very good
+    - extremly sad
+    - so saad
+    - so sad
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
